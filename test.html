@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test - Cozy Corner Cafe</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --primary-color: #3c2415;
+        --secondary-color: #6f4e37;
+        --coffee-cream: #d2b48c;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .hero {
+        height: 100vh;
+        background: linear-gradient(
+          135deg,
+          var(--primary-color) 0%,
+          var(--secondary-color) 100%
+        );
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+      }
+
+      .hero-title {
+        font-size: 3.5rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+      }
+
+      .highlight {
+        color: var(--coffee-cream);
+        font-family: "Dancing Script", cursive;
+        font-size: 4rem;
+      }
+
+      .hero-subtitle {
+        font-size: 1.3rem;
+        opacity: 0.9;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="hero">
+      <div>
+        <h1 class="hero-title">
+          Welcome to <span class="highlight">Cozy Corner</span>
+        </h1>
+        <p class="hero-subtitle">
+          Tempat Perfect untuk Nongkrong Santai atau Bekerja Produktif
+        </p>
+      </div>
+    </section>
+  </body>
+</html>

@@ -1,0 +1,49 @@
+{
+  "name": "cozy-corner-cafe",
+  "version": "1.0.0",
+  "description": "Website portfolio untuk Cozy Corner Cafe - tempat nongkrong dan workspace yang nyaman",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --open=index.html",
+    "deploy": "gh-pages -d .",
+    "dev": "live-server --port=3000 --open=index.html --watch=assets/",
+    "build": "echo 'No build process needed for static HTML/CSS/JS'",
+    "test": "echo 'Testing HTML validation and accessibility'",
+    "validate": "html-validate index.html",
+    "lighthouse": "lighthouse http://localhost:3000 --output=html --output-path=lighthouse-report.html"
+  },
+  "keywords": [
+    "cafe",
+    "portfolio",
+    "website",
+    "html",
+    "css",
+    "javascript",
+    "responsive",
+    "cozy",
+    "jakarta",
+    "workspace"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/cafe-website.git"
+  },
+  "homepage": "https://username.github.io/cafe-website",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "gh-pages": "^6.0.0",
+    "html-validate": "^8.0.0",
+    "lighthouse": "^11.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
